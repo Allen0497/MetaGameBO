@@ -1,0 +1,1 @@
+{"init_kwargs": {"input_dim": 3, "output_dim": 1, "num_layers": 5, "num_features": 50, "num_hidden_units": 64}, "model_type": "meta_learning.meta_model.TaskAgnosticModel"}
